@@ -1,0 +1,7 @@
+FirstName: Ronela
+MiddleName: Tahum
+LastName: Alarcio
+Age: 20
+Gender: Female
+Birthday: September 11, 2004
+Contacts: ronelaalarcio@gmail.com
