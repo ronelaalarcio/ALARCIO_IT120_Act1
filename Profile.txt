@@ -5,3 +5,9 @@ Age: 20
 Gender: Female
 Birthday: September 11, 2004
 Contacts: ronelaalarcio@gmail.com
+Birth Place: Arnedo Bolinao Pangasinan
+Religion: Roman Catholic
+Father's Name: Ronnie Alarcio
+Father's Occupation: Carpenter
+Mother's Name: Liwayway Alarcio
+Mother's Occupation: Company Worker
